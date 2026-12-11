@@ -24,7 +24,7 @@ _(Completar després d'executar `02_models.ipynb` amb les dades reals: model fin
 ## Estructura
 ```
 projecte-ml/
-|-- data/                 # creditcard.csv (no es puja a GitHub, vegeu data/README.md)
+|-- data/                 # creditcard.csv (no es puja a GitHub)
 |-- notebooks/
 |   |-- 01_exploration.ipynb   # atributs, valors perduts, target, correlacions
 |   `-- 02_models.ipynb        # baseline, models, CV, hiperparàmetres, test
@@ -49,8 +49,6 @@ jupyter notebook   # executar 01_exploration i després 02_models
 Seed fixada a `src/config.py` (`SEED = 42`).
 
 ## Equip
-- _Nom 1_
-- _Nom 2 (si escau)_
+- Marta Giménez
+- Eric Nogues
 
-## Declaració d'ús d'IA
-S'ha fet servir Claude (Anthropic) per generar l'esquelet del repositori i el codi inicial dels notebooks i per redactar els textos explicatius; el codi s'ha revisat i provat amb dades sintètiques. _(Ajusta aquesta declaració a l'ús real que n'hagis fet.)_
